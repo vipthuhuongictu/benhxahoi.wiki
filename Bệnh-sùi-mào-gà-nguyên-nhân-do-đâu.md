@@ -22,7 +22,11 @@ Nếu để lâu dài sẽ rất khó hỗ trợ Điều trị có hiệu quả 
 tránh quan hệ tình dục hoàn toàn khi phát hiện bệnh lý để phòng chứng bệnh lây lan nhiễm đối với Đối tượng khác.
 trị liệu sùi mào gà có 3 phương pháp: đốt điện, chấm dung dịch như podophyllin 25%, hoặc chấm acidtrichloracetic 80%. ngoài ra còn có một vài biện pháp hỗ trợ Điều trị khác như nitơ lỏng, laser hoặc phẫu thuật, được tiến hành ở một vài địa chỉ y tế có đủ trang thiết bị cùng kỹ thuật.
 quan tâm làm sạch bộ phận sinh dục ngoài bình thường bằng nước sạch và xà phòng hợp lý, không mặc chung quần áo…
+
 Nguồn: benhsuimaoga-th
+
 PHÒNG KHÁM NAM KHOA THIÊN HÒA
+
 Địa chỉ: Số 73 Trần Duy Hưng, Cầu Giấy, Hà Nội
+
 Đường dây nóng: 04.6673.9999
