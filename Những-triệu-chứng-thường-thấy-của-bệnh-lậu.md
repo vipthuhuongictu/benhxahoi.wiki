@@ -35,5 +35,7 @@ Trên đây là những giới thông tin tưởng cơ bản về tình trạng 
 Xem thêm: **[nguyên nhân gây sùi mào gà ở nữ giới](http://khambenhxahoi.info/benh-sui-mao-ga/)**
 
 PHONG KHÁM ĐA KHOA THIÊN HÒA
+
 Địa chỉ: Số 73 Trần Duy Hưng, Cầu Giấy, Hà Nội
+
 Đường dây nóng: 04.6673.9999
