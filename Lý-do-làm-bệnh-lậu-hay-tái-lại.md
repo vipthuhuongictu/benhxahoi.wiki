@@ -1,0 +1,16 @@
+Mặc dù **bệnh lậu** không tác hại nhiều và khó chữa như một số bệnh lý sùi mào gà, giang mai hay **[mụn dương vật](http://namkhoahanoi.vn/mun-duong-vat-va-nhung-dieu-can-biet.html)**. tuy thế, nếu như chứng bệnh không được điều trị có hiệu quả thì rất có thể sẽ dẫn tới rất nhiều biến chứng nguy hiểm cản trở nhiều tới chức năng, khả năng sinh sản của cả hai phái. Vậy đâu là những yếu tố làm cho người mắc bệnh lậu phải đối diện với những khả năng tái phát lại của bệnh lý.
+sử dụng thuốc không đúng liều, ít kiên trì:
+Lậu có tiến trình ủ bệnh khá ngắn cùng một vài biểu hiện rất dễ nhầm lẫn với một vài bệnh lý khác bởi thế đa phần tất cả mọi người đều nhận biết bệnh tật ở giai đoạn muộn. Khi đó, nếu như không tìm được địa điểm thăm khám chứng bệnh uy tín và kiên trì vận dụng theo phác đồ điều trị của bác sĩ  cho tới khi bệnh lý khỏi hoàn toàn thì sẽ có khả năng phải đối diện với vấn đề tái phát chứng bệnh là rất cao.
+Lời khuyên của chuyên gia: nếu như đã bị mắc bệnh lậu thì người bệnh cần phải tuân thủ nghiêm ngặt về liều lượng uống thuốc, những chỉ dẫn trực tiếp từ những bác sĩ điều trị, không được bỏ dở khi bệnh chỉ mới thuyên giảm mà chưa khỏi hoàn toàn.
+Không phối hợp chữa trị [bệnh lậu](http://khambenhxahoi.info/benh-lau/) cả ở vợ
+Như chúng ta đã biết bệnh lậu thường truyền bệnh qua đường tình dục không an toàn. Bởi vậy nếu như cả hai không cùng nhau điều trị thì bệnh tật sẽ dễ dàng lan truyền nhiễm qua lại cho nhau thông qua con đường giao hợp không an toàn hoặc qua các con đường gián tiếp khác như: mặc chung đồ, một số vết thương hở, đồ dùng cá nhân...
+
+Có quan hệ quá sớm khi mà chứng bệnh chưa khỏi hoàn toàn
+rất nhiều người thường có mong muốn sinh lý cao hoặc chưa nắm rõ được tình trạng lây nhiễm bệnh qua tình dục sớm quá sẽ tác động tới kết quả chữa trị. Điều này rất có thể sẽ gây nên việc lây nhiễm căn bệnh này sang người khác dễ dàng và làm bệnh càng ngày càng tiến triển phức tạp hơn gây khó khăn cho công việc chữa trị bệnh hiệu quả nhất.
+Không điều trị triệt để được các biến chứng do bệnh lậu gây nên
+một số bệnh nhân mắc bệnh lý lậu mãn tính: đối với nữ giới sẽ gây ra những biến chứng như viêm cổ tử cung và viêm vùng chậu. Ở nam giới gây ra nhiễm trùng niệu đạo, nhiễm trùng tuyến tiền liệt và [viêm tinh hoàn](http://namkhoahanoi.vn/viem-tinh-hoan). Trong tình huống này ngoài việc chữa trị bệnh lý lậu nếu mắc một số bệnh nêu trên thì cần phải điều trị song song những bệnh trên để phòng tránh nguy cơ tái phát của bệnh lý. thực tế, nếu như không điều trị được dứt điểm những bệnh này sẽ trở thành nguyên nhân làm cho bệnh lậu tái phát lại nhanh chóng.
+một vài nguồn gốc khác dẫn đến triệu chứng bệnh tật lậu tái phát
+- Không chú ý vệ sinh sạch sẽ, thường xuyên cơ quan sinh dục.
+- Có hoạt động quan hệ tình dục bừa bãi, không áp dụng cách an toàn sau điều trị.
+- Không lưu ý theo dõi khả năng tái phát bệnh của mình, phải đi khám lại ngay khi có một số dấu hiệu của bênh phát lại.
+Những nguồn gốc trên đây toàn thể người đã biết được một vài nguyên nhân làm cho bệnh lậu dễ tái phát. Nếu còn câu hỏi gì về chứng bệnh lậu người bệnh có thể gọi điện trực tiếp tới số điện thoại 04.6673.9999 để được tư vấn rõ hơn. Hoặc tới trực tiếp cơ sở 73 Trần Duy Hưng để được khám và điều trị lậu triệt để.
